@@ -1,0 +1,19 @@
+{
+  "name": "grok-icon-mcp",
+  "version": "1.0.0",
+  "description": "MCP server exposing Grok-style animated icon geometry as tools (zero dependency, stdio)",
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": {
+    "grok-icon-mcp": "index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "SEE LICENSE IN ATTRIBUTION.md",
+  "keywords": ["mcp", "grok", "icon", "svg", "animation", "geometry"]
+}
