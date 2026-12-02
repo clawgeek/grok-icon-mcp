@@ -4,6 +4,12 @@
 >
 > **原作者署名**：角色几何与造型归 **xAI** 所有；原始学习复刻项目由 **blessonism** 完成（[github.com/blessonism/grok-icon-study](https://github.com/blessonism/grok-icon-study)）。详见 [ATTRIBUTION.md](./ATTRIBUTION.md)。
 
+## 演示视频
+
+男声旁白 + 中英双语字幕，展示服务的 8 个工具与渲染能力：
+
+[▶ 下载 / 观看演示视频（MP4, 1280×720, 82s）](https://github.com/clawgeek/grok-icon-mcp/releases/download/v1.0.0/grok-icon-mcp-demo.mp4)
+
 ## 这是什么
 
 本项目**仅作为一个 MCP 服务**：通过 stdio 传输的 JSON-RPC 2.0（MCP 协议版本 `2024-11-05`），对外提供 8 个工具。它不包含网页界面，也不依赖浏览器、Canvas 或任何 npm 包。
