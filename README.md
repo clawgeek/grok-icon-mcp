@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="grok-icon-mcp banner" width="100%" />
+</p>
+
 # grok-icon-mcp
 
 > 一个零依赖的 MCP（Model Context Protocol）服务，把 Grok 风格动画图标的几何数据暴露成工具，供 AI 助手直接调用。
